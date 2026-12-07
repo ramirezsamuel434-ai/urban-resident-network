@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Business Signup | Urban Resident Network</title>
+
+    <meta name="description" content="Join Urban Resident Network and connect your local business with nearby condominium and apartment residents.">
+
+    <link rel="icon" type="image/png" href="/urban-resident-network-logo.png">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f0f7fb;
+            color: #14263c;
+        }
+
+        header {
+            background: white;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .navigation {
+            max-width: 1200px;
+            margin: auto;
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 210px;
+            max-width: 100%;
+            background: #03466a;
+            padding: 10px;
+            border-radius: 12px;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #14263c;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-links .button {
+            background: #1765ad;
+            color: white;
+            padding: 14px 20px;
+            border-radius: 8px;
+        }
+
+        .form-container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        iframe {
+            display: block;
+            width: 100%;
+            height: 1200px;
+            border: none;
+            background: transparent;
+        }
+
+        footer {
+            background: #03466a;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .navigation {
+                padding: 12px;
+                gap: 10px;
+            }
+
+            .logo {
+                width: 150px;
+            }
+
+            .nav-links {
+                gap: 10px;
+            }
+
+            .nav-links .contact {
+                display: none;
+            }
+
+            .nav-links .button {
+                padding: 10px 12px;
+                font-size: 12px;
+            }
+
+            iframe {
+                height: 1550px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navigation">
+
+            <a href="/">
+                <img
+                    class="logo"
+                    src="/urban-resident-network-logo.png"
+                    alt="Urban Resident Network">
+            </a>
+
+            <div class="nav-links">
+                <a class="contact" href="/#contact">Contact</a>
+                <a class="button" href="/">Back to Home</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="form-container">
+
+        <iframe
+            class="airtable-embed"
+            src="https://airtable.com/embed/app6SwBTzE9cjExz1/pagO8d2XqdBRCWRKf/form"
+            title="Urban Resident Network Business Signup">
+        </iframe>
+
+    </main>
+
+    <footer>
+        <strong>Urban Resident Network</strong>
+        <br>
+        Connecting residents. Supporting local businesses.
+        <br>
+        <a href="mailto:info@urbanresidentnetwork.com">
+            info@urbanresidentnetwork.com
+        </a>
+        <br><br>
+        &copy; <span id="year"></span> Urban Resident Network.
+        All rights reserved.
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
